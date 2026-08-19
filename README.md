@@ -4,7 +4,7 @@ Run Guide Labs' public Steerling-8B generation path as a finite, portable GPU
 job:
 
 ```bash
-anycloud job ghcr.io/anycloud-sh/steerling-8b:0.2.0-f2e5952-r1 --gpu-type a10 --gpus all
+anycloud job ghcr.io/anycloud-sh/steerling-8b:0.2.0-f2e5952-r2 --gpu-type a10 --gpus all
 ```
 
 This is an AnyCloud-maintained container and is not an official Guide Labs
@@ -21,7 +21,7 @@ metadata as JSON, and writes the same result to
 Pass generation arguments after `--`:
 
 ```bash
-anycloud job ghcr.io/anycloud-sh/steerling-8b:0.2.0-f2e5952-r1 \
+anycloud job ghcr.io/anycloud-sh/steerling-8b:0.2.0-f2e5952-r2 \
   --gpu-type a10 --gpus all -- \
   --prompt "The future of interpretable models is" \
   --max-new-tokens 64 --steps 64 --seed 42
@@ -34,7 +34,9 @@ Use an AnyCloud output bucket to retain `steerling.json` after the job exits.
 ```bash
 docker buildx build \
   --platform linux/amd64 \
-  -t ghcr.io/anycloud-sh/steerling-8b:0.2.0-f2e5952-r1 \
+  --build-arg IMAGE_REVISION="$(git rev-parse HEAD)" \
+  --provenance=false \
+  -t ghcr.io/anycloud-sh/steerling-8b:0.2.0-f2e5952-r2 \
   .
 ```
 
