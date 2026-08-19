@@ -1,6 +1,11 @@
 {
   "validated_at": "2026-08-18",
   "provider": "Lambda",
+  "region": "us-east-1",
+  "deployment_id": "steerling-repo-lam-260818",
+  "image": "ghcr.io/anycloud-sh/steerling-8b@sha256:f2e38b4fc240a4134f54a6c877db306411d3df4a7105a06c933cb5de5659de8f",
+  "image_tag": "0.2.0-f2e5952-r2",
+  "exit_code": 0,
   "model": "guidelabs/steerling-8b",
   "model_revision": "f2e59522c2f6d91c063770a4ce5514947a7b68bc",
   "source_revision": "f34ffa89e46969445f3cf6e7c885e9623a2047c1",

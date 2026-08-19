@@ -7,6 +7,9 @@ job:
 anycloud job ghcr.io/anycloud-sh/steerling-8b:0.2.0-f2e5952-r2 --gpu-type a10 --gpus all
 ```
 
+The immutable tag resolves to
+`sha256:f2e38b4fc240a4134f54a6c877db306411d3df4a7105a06c933cb5de5659de8f`.
+
 This is an AnyCloud-maintained container and is not an official Guide Labs
 image. It preserves the public upstream example while pinning the model, source,
 and runtime dependencies needed to reproduce it.
@@ -40,8 +43,8 @@ docker buildx build \
   .
 ```
 
-The published image was run successfully on a Lambda NVIDIA A10. The exact
-input, output, GPU, and pinned revisions are recorded in
+The exact published digest was run successfully on a Lambda NVIDIA A10. The
+deployment, input, output, GPU, and pinned revisions are recorded in
 [`validation/lambda-a10.json`](validation/lambda-a10.json).
 
 ## Pinned upstream inputs
