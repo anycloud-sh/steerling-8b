@@ -1,0 +1,13 @@
+{
+  "validated_at": "2026-08-18",
+  "provider": "Lambda",
+  "model": "guidelabs/steerling-8b",
+  "model_revision": "f2e59522c2f6d91c063770a4ce5514947a7b68bc",
+  "source_revision": "f34ffa89e46969445f3cf6e7c885e9623a2047c1",
+  "gpu": "NVIDIA A10",
+  "prompt": "The key to understanding neural networks is",
+  "max_new_tokens": 128,
+  "steps": 128,
+  "seed": 42,
+  "text": " to understand the role of neurons. Neurons are the basic building blocks of the brain and nervous system, and they work by sending and receiving electrical signals through synapses.\n\n<|endofchunk|>Neurons have three main parts: the cell body, the dendrites, and the axon. The cell body is where the neuron's nucleus is located, and it is responsible for controlling the neuron's activities. The dendrites are the extensions of the neuron that receive signals from other neurons. The axon is the extension of the neuron that sends signals to other neurons or muscles.\n\nWhen a neuron receives a signal from another neuron, it generates an action potential."
+}
